@@ -23,8 +23,7 @@ public class GameManager {
         this.turno  = turno;
     }
     public void iniciarJuego(){
-        Random random = new Random();
-        turno = random.nextInt(0,1);
+        turno = (int) Math.random();
     }
 
 }
